@@ -1,3 +1,4 @@
+This page provides information about the technologies used in the project. 
 ## Microcontroller
 A microcontroller is a small integrated circuit, which allows a user to write custom software and run it directly on the microcontroller hardware. Some microcontrollers have WiFi and Bluetooth radios onboard which we can write software for.
 
