@@ -6,3 +6,5 @@ If you are not technical and do not understand what all of this is, but would li
 
 This project runs on an ESP32 microcontroller by [ExpressIF](https://www.espressif.com/). The code running on the microcontroller is generated and managed by ESPHome. The microcontroller gathers data from the Kilovault Batteries and sends it to Home Assistant for collection and visualization. 
 ![Diagram of System](https://github.com/KalebTheMaker/Kilovault-hlx-bluetooth-BMS-monitor/blob/main/github/diagram00.jpg)
+
+![Home Assistant Demo](https://github.com/KalebTheMaker/Kilovault-hlx-bluetooth-BMS-monitor/blob/main/github/hassdemo00.jpg)
