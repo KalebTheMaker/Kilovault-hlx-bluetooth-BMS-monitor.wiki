@@ -10,7 +10,7 @@ A microcontroller is a small integrated circuit, which allows a user to write cu
 
 Links to vendors are NOT affiliate links.
 
-![ESP32 Image](../../blob/main/github/esp32.jpg)
+[[https://github.com/KalebTheMaker/Kilovault-hlx-bluetooth-BMS-monitor/blob/main/github/esp32.jpg|alt=ESP32]]
 
 ## ESPHome
 
