@@ -13,5 +13,7 @@ Links to vendors are NOT affiliate links.
 [[https://github.com/KalebTheMaker/Kilovault-hlx-bluetooth-BMS-monitor/blob/main/github/esp32.jpg|alt=ESP32]]
 
 ## ESPHome
+ESPHome is a system that controls microcontrollers such as the ESP32 using simple yet powerful configuration files and remotely through Home Automation Systems. ESPHome will also generate the code required to run on the microcontroller and upload it to the microcontroller.
 
 ## Home Assistant
+Home Assistant is a very powerful and configurable open source home automation system that can be run at home without the need of cloud services.
