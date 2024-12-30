@@ -4,5 +4,5 @@ This repository is for monitoring the Kilovault HLX+ Battery Management System v
 
 If you are not technical and do not understand what all of this is, but would like to utilize this project, I will do my best to provide information and instruction on how to get it up and running.
 
-# Description of Project
 This project runs on an ESP32 microcontroller by [ExpressIF](https://www.espressif.com/). The code running on the microcontroller is generated and managed by ESPHome. The microcontroller gathers data from the Kilovault Batteries and sends it to Home Assistant for collection and visualization. 
+![Diagram of System](https://github.com/KalebTheMaker/Kilovault-hlx-bluetooth-BMS-monitor/blob/main/github/diagram00.jpg)
