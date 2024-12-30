@@ -17,3 +17,12 @@ ESPHome is a system that controls microcontrollers such as the ESP32 using simpl
 
 ## Home Assistant
 Home Assistant is a very powerful and configurable open source home automation system that can be run at home without the need of cloud services.
+
+Home Assistant can run on hardware obtained from [Home Assistant](https://www.home-assistant.io/installation/) or on a low-cost Raspberry Pi mini computer.
+
+* [Home Assistant Green](https://www.home-assistant.io/green) is a good choice if you are looking to get Home Assistant up and running as easy and fast as possible. 
+* [Raspberry Pi](https://www.raspberrypi.com/) Is a good choice if you want to have plenty of flexibility and are comfortable tinkering with a device. 
+* [Home Assistant Yellow](https://www.home-assistant.io/yellow) Is a good choice if you are experienced with Raspberry Pi architecture and want to have the ultimate setup for Home Assistant. 
+
+Either Home Assistant Green, or the Raspberry PI are great starting points if you have never used Home Assistant and want to get it up and running. For the instructions in this repository, I will follow the path of **Raspberry PI**. 
+
